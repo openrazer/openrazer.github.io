@@ -143,6 +143,10 @@
                             <a href="https://github.com/openrazer/openrazer/issues/new?assignees=&labels=Device+Support&projects=&template=00-new-device.yml&title=Support+for+Razer+%5Bname%5D"><span class="fa fa-3x fa-plus"></span><br> Request device support</a>
                         </div>
                     </div>
+                    {% if page.devices.windows %}
+                        <br>
+                        <p class="gray">{{ page.devices.windows | markdownify }}</p>
+                    {% endif %}
                 </div>
             </div>
 

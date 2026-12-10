@@ -68,6 +68,13 @@ devices:
     keypads: A third party application is required for key rebinding, such as [input-remapper](https://github.com/sezanzeb/input-remapper/).
     headset: Only lighting features are supported. OpenRazer doesn't provide additional audio features.
     other: Webcams with no lighting features are not supported. Try [cameractrls](https://github.com/soyersoyer/cameractrls) to enable HDR and related functionality.
+    windows: >-
+        OpenRazer runs on Linux only, as it consists of a Linux kernel module and a D-Bus daemon.
+        If you want to control your Razer devices on Windows without Razer Synapse, there are
+        community projects for that, such as
+        [openrazer-win](https://github.com/Ar4ikov/openrazer-win), a user-space port that tracks
+        upstream device support. They are not maintained by the OpenRazer team - please report
+        issues to the respective project.
 
 download: >-
     Before installing the driver, you'll need to install a kernel headers package that matches your kernel version.
