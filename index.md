@@ -326,6 +326,12 @@ apps:
           technologies:
             - Python
 
+        - name: OpenChroma Controls
+          url: https://github.com/TLJTravis/open_chroma
+          logo: /img/apps/openchroma.png
+          technologies:
+            - Python, Qt 6
+
     complementary_intro: "These applications can further extend your device's functionality, but are not related to OpenRazer."
     complementary:
         - name: Input Remapper
