@@ -326,6 +326,13 @@ apps:
           technologies:
             - Python
 
+        - name: Lumen Control
+          url: https://github.com/alexgiroux/lumen-control
+          logo: /img/apps/lumen-control.svg
+          technologies:
+            - Python, Qt 6
+            - Tray Applet
+                
     complementary_intro: "These applications can further extend your device's functionality, but are not related to OpenRazer."
     complementary:
         - name: Input Remapper
