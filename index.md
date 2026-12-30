@@ -300,7 +300,6 @@ apps:
           logo: /img/apps/polychromatic.svg
           technologies:
             - Python, Qt 6
-            - Tray Applet
 
         - name: RazerGenie
           url: https://github.com/z3ntu/RazerGenie
