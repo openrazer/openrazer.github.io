@@ -308,12 +308,6 @@ apps:
           technologies:
             - Qt 6
 
-        - name: Snake
-          url: http://bithatch.co.uk/snake.html
-          logo: /img/apps/snake.png
-          technologies:
-            - Java
-
         - name: razer-cli
           url: https://github.com/lolei/razer-cli
           logo: fa fa-terminal
