@@ -319,6 +319,10 @@ apps:
           technologies:
             - Python
 
+        - name: '#openrazer on GitHub'
+          url: https://github.com/search?q=topic%3Aopenrazer+-topic%3Amacos+-topic%3Arazer-macos+-topic%3Awindows&type=repositories
+          logo: /img/apps/github.svg
+
     complementary_intro: "These applications can further extend your device's functionality, but are not related to OpenRazer."
     complementary:
         - name: Input Remapper
